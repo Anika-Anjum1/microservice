@@ -1,0 +1,100 @@
+2025-04-15 12:12:21 | INFO | router.py:log_requests:24 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-15 12:12:21 | INFO | router.py:log_requests:28 | Response status: 200 for POST http://127.0.0.1:8003/token | 
+2025-04-15 12:12:37 | INFO | router.py:log_requests:24 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-15 12:12:38 | INFO | router.py:log_requests:28 | Response status: 200 for POST http://127.0.0.1:8003/token | 
+2025-04-15 12:13:58 | INFO | router.py:log_requests:24 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-15 12:13:58 | INFO | router.py:log_requests:28 | Response status: 200 for POST http://127.0.0.1:8003/token | 
+2025-04-15 12:14:01 | INFO | router.py:log_requests:24 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-15 12:14:01 | INFO | router.py:log_requests:28 | Response status: 200 for POST http://127.0.0.1:8003/token | 
+2025-04-15 12:21:31 | INFO | router.py:log_requests:24 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-15 12:21:31 | INFO | router.py:log_requests:28 | Response status: 200 for POST http://127.0.0.1:8003/token | 
+2025-04-15 12:21:38 | INFO | router.py:log_requests:24 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-15 12:21:39 | INFO | router.py:log_requests:28 | Response status: 200 for POST http://127.0.0.1:8003/token | 
+2025-04-15 12:21:51 | INFO | router.py:log_requests:24 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-15 12:21:51 | INFO | router.py:log_requests:28 | Response status: 500 for POST http://127.0.0.1:8003/token | 
+2025-04-15 12:22:02 | INFO | router.py:log_requests:24 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-15 12:22:02 | INFO | router.py:log_requests:28 | Response status: 200 for POST http://127.0.0.1:8003/token | 
+2025-04-15 12:27:27 | INFO | router.py:log_requests:24 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-15 12:27:28 | INFO | router.py:log_requests:28 | Response status: 200 for POST http://127.0.0.1:8003/token | 
+2025-04-15 12:27:35 | INFO | router.py:log_requests:24 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-15 12:27:35 | INFO | router.py:log_requests:28 | Response status: 200 for POST http://127.0.0.1:8003/token | 
+2025-04-15 12:27:43 | INFO | router.py:log_requests:24 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-15 12:27:43 | INFO | router.py:log_requests:28 | Response status: 200 for POST http://127.0.0.1:8003/token | 
+2025-04-15 12:27:51 | INFO | router.py:log_requests:24 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-15 12:27:51 | INFO | router.py:log_requests:28 | Response status: 200 for POST http://127.0.0.1:8003/token | 
+2025-04-15 14:00:53 | INFO | router.py:log_requests:24 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-15 14:00:53 | INFO | router.py:log_requests:28 | Response status: 200 for POST http://127.0.0.1:8003/token | 
+2025-04-15 14:00:54 | INFO | router.py:log_requests:24 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-15 14:00:54 | INFO | router.py:log_requests:28 | Response status: 200 for POST http://127.0.0.1:8003/token | 
+2025-04-15 14:03:43 | INFO | router.py:log_requests:24 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-15 14:03:43 | INFO | router.py:log_requests:28 | Response status: 200 for POST http://127.0.0.1:8003/token | 
+2025-04-15 14:03:46 | INFO | router.py:log_requests:24 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-15 14:03:46 | INFO | router.py:log_requests:28 | Response status: 200 for POST http://127.0.0.1:8003/token | 
+2025-04-15 14:04:05 | INFO | router.py:log_requests:24 | Incoming request: POST http://127.0.0.1:8003/verify1 | 
+2025-04-15 14:04:05 | INFO | router.py:log_requests:28 | Response status: 405 for POST http://127.0.0.1:8003/verify1 | 
+2025-04-15 14:04:09 | INFO | router.py:log_requests:24 | Incoming request: GET http://127.0.0.1:8003/verify1 | 
+2025-04-15 14:04:09 | INFO | router.py:log_requests:28 | Response status: 401 for GET http://127.0.0.1:8003/verify1 | 
+2025-04-15 14:04:23 | INFO | router.py:log_requests:24 | Incoming request: POST http://127.0.0.1:8003/verify1 | 
+2025-04-15 14:04:23 | INFO | router.py:log_requests:28 | Response status: 405 for POST http://127.0.0.1:8003/verify1 | 
+2025-04-15 14:04:32 | INFO | router.py:log_requests:24 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-15 14:04:32 | INFO | router.py:log_requests:28 | Response status: 200 for POST http://127.0.0.1:8003/token | 
+2025-04-15 14:04:48 | INFO | router.py:log_requests:24 | Incoming request: GET http://127.0.0.1:8003/verify1 | 
+2025-04-15 14:04:48 | INFO | router.py:log_requests:28 | Response status: 200 for GET http://127.0.0.1:8003/verify1 | 
+2025-04-15 14:23:53 | INFO | router.py:log_requests:24 | Incoming request: GET http://127.0.0.1:8003/verify1 | 
+2025-04-15 14:23:53 | INFO | router.py:log_requests:28 | Response status: 200 for GET http://127.0.0.1:8003/verify1 | 
+2025-04-15 14:24:01 | INFO | router.py:log_requests:24 | Incoming request: GET http://127.0.0.1:8003/verify1 | 
+2025-04-15 14:24:01 | INFO | router.py:log_requests:28 | Response status: 200 for GET http://127.0.0.1:8003/verify1 | 
+2025-04-17 15:46:46 | INFO | router.py:log_requests:24 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-17 15:46:46 | INFO | router.py:log_requests:28 | Response status: 200 for POST http://127.0.0.1:8003/token | 
+2025-04-17 17:01:01 | INFO | router.py:log_requests:24 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-17 17:01:02 | INFO | router.py:log_requests:28 | Response status: 200 for POST http://127.0.0.1:8003/token | 
+2025-04-17 17:29:25 | INFO | router.py:log_requests:28 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-17 17:29:26 | INFO | router.py:log_requests:32 | Response status: 200 for POST http://127.0.0.1:8003/token | 
+2025-04-20 12:07:48 | INFO | router.py:log_requests:28 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-20 12:07:48 | INFO | router.py:log_requests:32 | Response status: 200 for POST http://127.0.0.1:8003/token | 
+2025-04-20 12:09:09 | INFO | router.py:log_requests:28 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-20 12:09:09 | INFO | router.py:log_requests:32 | Response status: 500 for POST http://127.0.0.1:8003/token | 
+2025-04-20 12:10:35 | INFO | router.py:log_requests:28 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-20 12:10:35 | INFO | router.py:log_requests:32 | Response status: 500 for POST http://127.0.0.1:8003/token | 
+2025-04-20 12:10:42 | INFO | router.py:log_requests:28 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-20 12:10:42 | INFO | router.py:log_requests:32 | Response status: 200 for POST http://127.0.0.1:8003/token | 
+2025-04-20 12:12:37 | INFO | router.py:log_requests:28 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-20 12:12:37 | INFO | router.py:log_requests:32 | Response status: 200 for POST http://127.0.0.1:8003/token | 
+2025-04-21 14:45:55 | INFO | router.py:log_requests:28 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-21 14:45:56 | INFO | router.py:log_requests:32 | Response status: 200 for POST http://127.0.0.1:8003/token | 
+2025-04-21 14:46:16 | INFO | router.py:log_requests:28 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-21 14:46:16 | INFO | router.py:log_requests:32 | Response status: 200 for POST http://127.0.0.1:8003/token | 
+2025-04-21 15:46:22 | INFO | router.py:log_requests:28 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-21 15:46:22 | INFO | router.py:log_requests:32 | Response status: 200 for POST http://127.0.0.1:8003/token | 
+2025-04-21 15:47:09 | INFO | router.py:log_requests:28 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-21 15:47:10 | INFO | router.py:log_requests:32 | Response status: 200 for POST http://127.0.0.1:8003/token | 
+2025-04-21 15:47:37 | INFO | router.py:log_requests:28 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-21 15:47:37 | INFO | router.py:log_requests:32 | Response status: 500 for POST http://127.0.0.1:8003/token | 
+2025-04-21 15:47:40 | INFO | router.py:log_requests:28 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-21 15:47:40 | INFO | router.py:log_requests:32 | Response status: 200 for POST http://127.0.0.1:8003/token | 
+2025-04-21 16:06:55 | INFO | router.py:log_requests:28 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-21 16:06:56 | INFO | router.py:log_requests:32 | Response status: 200 for POST http://127.0.0.1:8003/token | 
+2025-04-21 16:07:22 | INFO | router.py:log_requests:28 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-21 16:07:23 | INFO | router.py:log_requests:32 | Response status: 200 for POST http://127.0.0.1:8003/token | 
+2025-04-21 17:14:03 | INFO | router.py:log_requests:28 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-21 17:14:03 | INFO | router.py:log_requests:32 | Response status: 200 for POST http://127.0.0.1:8003/token | 
+2025-04-21 17:14:58 | INFO | router.py:log_requests:28 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-21 17:14:59 | INFO | router.py:log_requests:32 | Response status: 200 for POST http://127.0.0.1:8003/token | 
+2025-04-21 17:17:20 | INFO | router.py:log_requests:28 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-21 17:17:21 | INFO | router.py:log_requests:32 | Response status: 200 for POST http://127.0.0.1:8003/token | 
+2025-04-21 17:31:02 | INFO | router.py:log_requests:28 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-21 17:31:02 | INFO | router.py:log_requests:32 | Response status: 200 for POST http://127.0.0.1:8003/token | 
+2025-04-21 17:49:44 | INFO | router.py:log_requests:28 | Incoming request: GET http://127.0.0.1:8003/token | 
+2025-04-21 17:49:44 | INFO | router.py:log_requests:32 | Response status: 405 for GET http://127.0.0.1:8003/token | 
+2025-04-21 17:49:53 | INFO | router.py:log_requests:28 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-21 17:49:54 | INFO | router.py:log_requests:32 | Response status: 200 for POST http://127.0.0.1:8003/token | 
+2025-04-22 10:47:49 | INFO | router.py:log_requests:28 | Incoming request: GET http://127.0.0.1:8003/token | 
+2025-04-22 10:47:49 | INFO | router.py:log_requests:32 | Response status: 405 for GET http://127.0.0.1:8003/token | 
+2025-04-22 10:47:56 | INFO | router.py:log_requests:28 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-22 10:47:56 | INFO | router.py:log_requests:32 | Response status: 200 for POST http://127.0.0.1:8003/token | 
+2025-04-22 12:09:39 | INFO | router.py:log_requests:28 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-22 12:09:39 | INFO | router.py:log_requests:32 | Response status: 200 for POST http://127.0.0.1:8003/token | 
+2025-04-22 12:11:34 | INFO | router.py:log_requests:28 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-22 12:11:34 | INFO | router.py:log_requests:32 | Response status: 200 for POST http://127.0.0.1:8003/token | 
+2025-04-24 09:51:39 | INFO | router.py:log_requests:28 | Incoming request: POST http://127.0.0.1:8003/token | 
+2025-04-24 09:51:39 | INFO | router.py:log_requests:32 | Response status: 200 for POST http://127.0.0.1:8003/token | 

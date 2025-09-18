@@ -1,0 +1,14 @@
+2025-04-17 17:30:35 | INFO | router.py:log_requests:38 | Incoming request: GET http://127.0.0.1:8001/v1/app1 | 
+2025-04-17 17:30:35 | INFO | router.py:log_requests:42 | Response status: 200 for GET http://127.0.0.1:8001/v1/app1 | 
+2025-04-17 17:47:43 | INFO | router.py:log_requests:38 | Incoming request: GET http://127.0.0.1:8001/v1/app1 | 
+2025-04-17 17:47:43 | INFO | router.py:log_requests:42 | Response status: 200 for GET http://127.0.0.1:8001/v1/app1 | 
+2025-04-17 17:47:44 | INFO | router.py:log_requests:38 | Incoming request: GET http://127.0.0.1:8001/v1/app1 | 
+2025-04-17 17:47:44 | INFO | router.py:log_requests:42 | Response status: 200 for GET http://127.0.0.1:8001/v1/app1 | 
+2025-04-17 17:47:45 | INFO | router.py:log_requests:38 | Incoming request: GET http://127.0.0.1:8001/v1/app1 | 
+2025-04-17 17:47:45 | INFO | router.py:log_requests:42 | Response status: 200 for GET http://127.0.0.1:8001/v1/app1 | 
+2025-04-26 15:05:59 | INFO | router.py:log_requests:38 | Incoming request: GET http://localhost:8001/v1/app1 | 
+2025-04-26 15:05:59 | INFO | router.py:log_requests:42 | Response status: 200 for GET http://localhost:8001/v1/app1 | 
+2025-04-26 15:10:01 | INFO | router.py:log_requests:38 | Incoming request: GET http://localhost:8001/v1/app11 | 
+2025-04-26 15:10:01 | INFO | router.py:log_requests:42 | Response status: 401 for GET http://localhost:8001/v1/app11 | 
+2025-04-26 15:10:09 | INFO | router.py:log_requests:38 | Incoming request: GET http://localhost:8001/v1/app1 | 
+2025-04-26 15:10:09 | INFO | router.py:log_requests:42 | Response status: 200 for GET http://localhost:8001/v1/app1 | 

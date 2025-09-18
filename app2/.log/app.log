@@ -1,0 +1,4 @@
+2025-04-17 17:01:59 | INFO | router.py:log_requests:21 | Incoming request: GET http://127.0.0.1:8002/v1/app22 | 
+2025-04-17 17:01:59 | INFO | router.py:log_requests:25 | Response status: 200 for GET http://127.0.0.1:8002/v1/app22 | 
+2025-04-20 12:14:21 | INFO | router.py:log_requests:21 | Incoming request: GET http://127.0.0.1:8002/v1/app22 | 
+2025-04-20 12:14:22 | INFO | router.py:log_requests:25 | Response status: 200 for GET http://127.0.0.1:8002/v1/app22 | 
